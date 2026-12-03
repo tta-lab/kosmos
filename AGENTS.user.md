@@ -11,6 +11,18 @@
 - Keep maintained documentation focused on current behavior and procedures; record task progress and one-time execution evidence in PRs, notes or version history.
 - When evidence shows an existing process is redundant or excessive, recommend a concrete simplification, explaining the process's purpose and cost and the tradeoffs. Do not expand the task into an unrequested audit or cleanup. Do not implement high effort optional improvements; record concrete, useful ones in `.scratch/defered/`.
 
+## Task status replies
+
+When helpful, put one of the status lines below on its own first line,
+followed by a blank line and the details.
+
+- `✅ 任务已完成` when the full requested scope is complete. Summarize what
+  was delivered and verified.
+- `⏸️ 等待确认` when proceeding requires the user's decision or approval.
+  State what needs confirmation and what happens if they approve.
+- `⚠️ 任务受阻` when a concrete blocker prevents further progress. State
+  what is complete, where work stopped, and what would unblock it.
+
 ## Host-local instructions
 
 This file contains portable user-level rules. Read
